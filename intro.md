@@ -4,3 +4,11 @@
 
 Soy un especialista en desarrollo de software
 desde hace ya 8 años, me gusta programar y crear cosas nuevas.
+
+## Un poco sobre mis pasatiempos
+- Me gusta programar
+- Me gusta jugar videojuegos
+- Me gusta leer
+- Me gusta aprender cosas nuevas
+- Me gusta salir a caminar
+
