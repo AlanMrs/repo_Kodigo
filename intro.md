@@ -12,3 +12,8 @@ desde hace ya 8 años, me gusta programar y crear cosas nuevas.
 - Me gusta aprender cosas nuevas
 - Me gusta salir a caminar
 
+## Un poco sobre los viajes que realizo
+- al Trabajo en Santa Rosa de Lima
+- a la Universidad en San Salvador
+
+
