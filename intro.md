@@ -16,4 +16,8 @@ desde hace ya 8 años, me gusta programar y crear cosas nuevas.
 - al Trabajo en Santa Rosa de Lima
 - a la Universidad en San Salvador
 
+## Tareas que he ralizado en la formación
+- Tareas sobre IA
+- Tareas sobre n8n
+- Tareas sobre Git
 
